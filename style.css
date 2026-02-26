@@ -1,0 +1,173 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#b0004b,#ff007f);
+}
+
+
+
+.login-box{
+  width:350px;
+  background:#ffffff;
+  padding:40px 30px;
+  border-radius:6px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+  text-align:center;
+}
+
+
+.login-box h2{
+  text-align:left;
+  margin-bottom:30px;
+  font-size:26px;
+  position:relative;
+}
+
+.login-box h2::after{
+  content:"";
+  width:35px;
+  height:4px;
+  background:#ff007f;
+  position:absolute;
+  bottom:-6px;
+  left:0;
+}
+
+
+
+.input-group{
+  margin-bottom:25px;
+  text-align:left;
+}
+
+.input-group input{
+  width:100%;
+  border:none;
+  border-bottom:2px solid #ccc;
+  padding:10px 5px;
+  font-size:14px;
+  outline:none;
+  transition:0.3s;
+}
+
+.input-group input:focus{
+  border-bottom:2px solid #ff007f;
+}
+
+
+
+.btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:4px;
+  background:linear-gradient(135deg,#b0004b,#ff007f);
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:10px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  opacity:0.9;
+}
+
+/* Divider Text */
+
+.or{
+  margin:20px 0;
+  font-size:13px;
+  color:#555;
+}
+
+/* Social Buttons */
+
+.social-btn{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:4px;
+  color:#fff;
+  margin-bottom:12px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.twitter{
+  background:#1DA1F2;
+}
+
+.facebook{
+  background:#3b5998;
+}
+
+.social-btn:hover{
+  opacity:0.9;
+}
+
+
+
+
+.corner-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 20px;   /* Change to left:20px; for bottom-left */
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btn:active {
+    transform: scale(0.95);
+  } 
+
+
+  
+
+.corner-btnn {
+    position: fixed;
+    bottom: 40px;
+   
+    left: 20px;
+
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .corner-btnn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .corner-btnn:active {
+    transform: scale(0.95);
+  }
